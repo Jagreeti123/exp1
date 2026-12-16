@@ -1,0 +1,5 @@
+registration feature
+
+name
+email
+password
